@@ -2,8 +2,29 @@
 
 > A **Battle Cats-style 2D lane-defense strategy game** built for Android in **Godot 4.8** and **GDScript**, featuring elemental counters, three-layer combat (Ground, Flying, Underground), 4 campaign chapters, gacha heroes, and multi-phase boss battles.
 
+![Floop Battles Main Menu](images/main_menu.png)
+
 > [!NOTE]
-> This is the public showcase repository for **Floop Battles**. The full game source code and art assets live in a private repository.
+> This is the public showcase repository for **Floop Battles**. The full game source code and project files live in a private repository.
+
+---
+
+## Screenshots
+
+### Lane Combat & Boss Battles
+| Daylight Skirmish (`Stage 1-1 — Sunny Meadow`) | Citadel Boss Fight (`Stage 1-7 — Ooze Stronghold`) |
+| :---: | :---: |
+| ![Sunny Meadow Battle](images/battle_meadow.png) | ![Ooze Stronghold Boss Battle](images/battle_boss.png) |
+
+### Campaign Map & Squad Management
+| 4-Chapter World Map (`28 Stages`) | Upgrades & 8-Slot Team Builder |
+| :---: | :---: |
+| ![World Map](images/stage_map.png) | ![Upgrades and Team](images/upgrades_menu.png) |
+
+### Gacha Summons & Bestiary
+| Hero Legends Capsule (`19 Gacha Heroes`) | Hunter's Log (`20 Enemy & Boss Entries`) |
+| :---: | :---: |
+| ![Floop Gacha](images/gacha_menu.png) | ![Hunter's Log](images/hunters_log.png) |
 
 ---
 
@@ -16,7 +37,7 @@ In **Floop Battles**, you command an army of **Floops** and summonable **Heroes*
 ## Key Features
 
 ### Campaign — 4 Chapters & 28 Stages
-Progress across a visual stage map with escalating wave scripts, mid-bosses, chapter final bosses, and Gem clear milestones:
+Progress across a visual world map with escalating wave scripts, mid-bosses, chapter final bosses, and Gem clear milestones:
 
 | Chapter | Name | Focus |
 | :---: | :--- | :--- |
